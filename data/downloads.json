@@ -14,9 +14,9 @@
     },
     "app-04": {
       "name": "Faster Downloads",
-      "total": 56
+      "total": 89
     }
   },
   "note": "Cumulative APK downloads per app, summed across every GitHub release and never allowed to fall. Written by tools/sync_downloads.py; do not hand-edit.",
-  "updated": "2026-11-15T07:51:07Z"
+  "updated": "2026-11-29T10:22:16Z"
 }
