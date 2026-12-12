@@ -2,7 +2,7 @@
   "apps": {
     "app-01": {
       "name": "AutoWall",
-      "total": 18
+      "total": 20
     },
     "app-02": {
       "name": "Progress Tracker",
@@ -14,9 +14,9 @@
     },
     "app-04": {
       "name": "Faster Downloads",
-      "total": 109
+      "total": 110
     }
   },
   "note": "Cumulative APK downloads per app, summed across every GitHub release and never allowed to fall. Written by tools/sync_downloads.py; do not hand-edit.",
-  "updated": "2026-12-11T21:26:54Z"
+  "updated": "2026-12-12T11:22:47Z"
 }
